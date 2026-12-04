@@ -1,0 +1,13 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/live/*"
+  to = "/.netlify/functions/proxy/live/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/seg/*"
+  to = "/.netlify/functions/proxy/seg/:splat"
+  status = 200
