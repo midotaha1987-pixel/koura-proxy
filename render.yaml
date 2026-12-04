@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: koura-proxy
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: XTREAM_HOST
+        sync: false
+      - key: XTREAM_USER
+        sync: false
+      - key: XTREAM_PASS
+        sync: false

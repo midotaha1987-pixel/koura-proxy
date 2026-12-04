@@ -1,0 +1,1 @@
+{"description":"Koura Live 2 — Xtream HLS proxy (Render free tier; same handler as the Cloudflare Worker)","engines":{"node":">=20"},"name":"koura-live-proxy","private":true,"scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
